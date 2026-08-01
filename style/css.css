@@ -1,0 +1,997 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    color: #fff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+html{
+    scroll-behavior:smooth;
+}
+                                                        /* header */
+.header {
+    width: 100%;
+    height: 55px;
+    background-color: rgba(0, 0, 0, 0.7);
+    overflow: auto;
+    position: fixed;
+    z-index: 20;
+}
+.header-form {
+    float: left;
+    margin-top: 12px;
+    position: relative;
+}
+.header-icon {
+    margin: 10 40 0 50;
+    font-size: 30px;
+    float: left;
+}
+.header-input {
+    width: 300px;
+    height: 30px;
+    height: px;
+    border: none;
+    border-radius: 20px;
+}
+.header-place {
+    position: absolute;
+    margin: 5 0 0 10;
+    font-size: 20px;
+    color: black;
+}
+.header-ul {
+    float: right;
+    margin: 15 50 0 0;
+}
+.header-ul li {
+    display: inline;
+    list-style: none;
+    margin-left: 40px;
+}
+.header-ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    position: relative;
+    padding-bottom: 5px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+}
+.header-ul li a::after,
+.header-list a::after {
+    content: "";
+    position: absolute;
+    border-bottom: 3px solid #2f63ff;
+    width: 0px;
+    left: 0;
+}
+.header-ul li a:hover::after,
+.header-list a:hover::after {
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+}
+.header-ul li a:focus,
+.header-list a:focus {
+    border-bottom: 3px solid #2f63ff;
+}
+.header-menu {
+    display: inline-block;
+    position: relative;
+}
+.header-list {
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    display: none;
+    position: fixed;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+.header-list a {
+    display: block;
+    margin: 20 0;
+    font-size: 15;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+}
+.header-menu:hover .header-list {
+    transition: 10s;
+    display: block;
+}
+                                                                /* hero */
+.hero {
+    width: 100%;
+    height: 100vh;
+    background: url(../images/downloa.jpg) center;
+    background-size: cover;
+    position: relative;
+}
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    position: absolute;
+}
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+}
+.hero-content h2 {
+    font-size: 40px;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    text-transform: uppercase;
+}
+.hero-content p {
+    margin: 20 0;
+    font-size: 17;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+}
+.hero-button {
+    width: 200px;
+    height: 55px;
+    background-color: #567ef4;
+    border: none;
+    border-radius: 20px;
+    margin: 0 10;
+    color: #fff;
+    font-size: 17px;
+}
+.hero-button2 {
+    background-color: rgb(183, 183, 183);
+    color: black;
+
+}
+.hero-button2:hover {
+    background-color: rgba(183, 183, 183, 0.7);
+}
+.hero-button3:hover {
+    background-color: rgba(58, 119, 205, 0.7);
+}
+                                                                /* welcome*/
+.welcome {
+    text-align: center;
+    width: 100%;
+    height: 100vh;
+    color: black;
+    position: relative;
+}
+.welcome-h2 , .destinations-h2, .services-h2,.price-h2,.team-h2,.news-h2{
+    color: black;
+    text-transform: capitalize;
+    padding-top: 100px;
+    font-size: 40px;
+}
+.welcome-line ,.destinations-line ,.services-line,.choose-line,.price-line,.team-line,.news-line{
+    width: 100px;
+    height: 3px;
+    background-color: #567ef4;
+    margin: 5 auto 50 auto;
+}
+.welcome-container {
+    width: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 4;
+}
+.welcome-container-div1 {
+    width: 30%;
+    height: 300px;
+    float: left;
+    border: 3px solid #567ef4;
+    border-radius: 10px;
+    padding: 30px 15 30 15;
+    position: relative;
+    z-index: 1;
+}
+.welcome-container-div1::after {
+    content: "";
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    background-color: #0040ff;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    z-index: -1;
+}
+.welcome-container-div1:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;
+    transition: 1s;
+}
+.welcome-container-div2 {
+    margin: 0 5%;
+}
+.welcome-icon,
+.welcome-icon2,
+.welcome-icon3 {
+    color: #1E90FF;
+    font-size: 40px;
+}
+.welcome-h3 {
+    margin: 30 0;
+    font-size: 25px;
+    text-transform: capitalize;
+}
+.welcome-container-div1:hover .welcome-h3 {
+    color: #fff;
+    transition: 2s;
+}
+.welcome-p {
+    font-size: 17px;
+    color: #4f4f4f;
+    text-transform: capitalize;
+}
+.welcome-container-div1:hover .welcome-p{
+    color:#000000;
+    transition: 2s;
+}
+.welcome-p1 {
+    margin-top: 30px;
+    color: #3765f0;
+    font-size: 18;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+.welcome-icon2 {
+    color: FF8C00;
+}
+.welcome-icon3 {
+    color: #32CD32;
+}
+                                                    /* destinations */
+.destinations{
+    width:100%;
+    height:100vh;
+    text-align: center;
+    background-color: #89bcff;
+}
+.destinations-h2{
+    padding-top:40px;
+}
+.destinations-line{
+    width:150px;
+}
+.destinations-container{
+    width:70%;
+    height:70%;
+    margin: auto;
+    overflow: auto;
+}
+.destinations-div1, .services-div1{
+    width:30%;
+    height:100%;
+    float:left;
+}
+.destinations-div2,.services-div2{
+    margin: 0 5%;
+}
+.destinations-nesting{
+    width:100%;
+    height:45%;
+    position: relative;
+    background:url(../images/Paris\ Travel\ Guide_\ Luxury\ Experiences\ &\ Iconic\ Views.jpg) ;
+    background-size: cover;
+}
+.destinations-content{
+    width:100%;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    display: none;
+    padding:0 10;
+}
+.destinations-content h2{
+    color:rgb(118, 212, 241);
+    font-size: 40px;
+    padding-bottom: 20;
+    text-transform: capitalize;
+}
+.destinations-content p{
+    font-size: 17px;
+    margin-bottom: 20px;
+    line-height: 20px;
+    overflow: auto;
+}
+.destinations-icon1,.destinations-icon2{
+    font-size: 25px;
+    cursor: pointer;
+    line-height: 40px;
+}
+.destinations-a{
+    display: block;
+    width: 50px;
+    height:40px;
+    background-color:rgba(0, 0, 0, 0.4);
+    float: left;
+    border-radius: 5px;
+}
+.destinations-a1{
+    margin-left:30%;
+    margin-right: 5%;
+}
+.destinations-icon1:hover{
+    color: rgb(255, 0, 0);
+} 
+.destinations-icon2:hover{
+    color: rgb(255, 228, 52);
+} 
+.destinations-overlay{
+    width: 100%;
+    height:100%;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none;
+}
+.destinations-nesting:hover .destinations-content,.destinations-nesting:hover .destinations-overlay{
+    display: block;
+}
+.destinations-nesting2{
+    margin-top: 10%;
+    background-image: url(../images/15\ Top\ Tours\ in\ Bali_\ A\ Guide\ To\ The\ Best\ Activities\ -\ Goats\ On\ The\ Road.jpg);
+}
+.destinations-nesting3{
+    background-image: url(../images/Fotos\ de\ Dubai_\ 30\ imagens\ que\ mostram\ a\ modernidade\ dessa\ cidade.jpg);
+}
+.destinations-nesting4{
+    margin-top: 10%;
+    background-image: url(../images/it.jpg);
+    background-position: center;
+}
+.destinations-nesting5{
+    background-image: url(../images/✨\ Santorini\ –\ Paradise\ in\ Greece\ 🇬🇷\ Sunset\ views\ you’ll\ never\ forget\ 🌅💙.jpg);
+    background-position: center;
+}
+.destinations-nesting6{
+    margin-top: 10%;
+    background-image: url(../images/ПУТЕШЕСТВИЯ\ _\ ТУРЫ\ _\ ОТДЫХ.jpg);
+    background-position: center;
+}
+                                                            /* services */
+.services{
+    width:100%;
+    height:100vh;
+    color:#000000;
+}
+.services-h2,.price-h2{
+    text-align: center;
+    padding-top:50px;
+}
+.services-line{
+    margin-bottom: 20px;
+}
+.services-container{
+    width:80%;
+    height:70%;
+    margin: auto;
+}
+.services-div1{
+    width:25%;
+    height:100%;
+    float:left;
+}
+.services-div2{
+    margin: 0 12.5%;
+}
+.services-nesting{
+    width:100%;
+    height:40%;
+    margin-bottom: 20%;
+    border: 3px solid #567ef4;
+    border-radius: 10px;
+    padding:40 10px;
+    position: relative;
+}
+.services-nesting::after{
+    content: "";
+    position: absolute;
+    width: 0px;
+    height:0px;
+    top:0;
+    left:0;
+    background-color: #0040ff;
+    z-index: -1;
+}
+.services-nesting:hover::after{
+    transition: 1s;
+    width: 100%;
+    height:100%;
+    opacity: 0.2;
+}
+.services-nesting a{
+    height:100%;
+    color:#000000;
+    font-size: 30px;
+}
+.services-content{
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    height:60%;
+    width:230px;
+    margin-left: 15px;
+}
+.services-content h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+.services-nesting:hover .services-content h2{
+    color:#5922e4;
+}
+.services-content p{
+    color:rgb(87, 87, 87);
+    font-size: 17px;
+    line-height: 20px;
+}
+.services-nesting:hover .services-content p{
+    color:#000000;
+}
+                                                        /* choose */
+.choose,.price{
+    width:100%;
+    height:100vh;
+}
+.choose-container{
+    width:80%;
+    height:92%;
+    margin:auto;
+    overflow: auto;
+}
+.choose-content{
+    width:60%;
+    height:100%;
+    float: left;
+    padding-top:20px;
+}
+.choose-image{
+    width: 35%;
+    height:100%;
+    float:right;
+    text-align: center;
+    padding-top:55px;
+}
+.choose-content h2{
+    color:#000000;
+    padding-top:50px;
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.choose-line{
+    width: 150px;
+    height: 5px;
+    border-radius: 2px;
+    margin: 10 0 0 0;
+}
+.choose-p{
+    color:#565656;
+    margin: 50 0;
+    font-size: 18px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+}
+.choose-ol{
+    color:#000000;
+}
+.choose-icon{
+    color:#1E90FF;
+    font-size: 25px;
+}
+.choose-icon2{
+    color:#FF8C00;
+    font-size: 25px;
+}
+.choose-icon3{
+    color: #32CD32;
+    font-size: 25px;
+}
+.choose-icon4{
+    color:#FFD700;
+    font-size: 25px;
+}
+.choose-ol li h3{
+    display: inline;
+    font-size: 25px;
+    margin-top: -5px;
+    text-transform: capitalize;
+}
+.choose-ol li p{
+    padding: 5 0 20 30;
+    color:#565656;
+    font-size: 18px;
+}
+.choose-image .image{
+    width:80%;
+    height:90%;
+    background-image: url(../images/download.jpg);
+    background-size: cover;
+    margin-left: 80px;
+}
+.choose-image ol{
+    list-style: none;
+    overflow: auto;
+    margin:10 0 0 220;
+}
+.choose-image ol div{
+    width:15px;
+    height:15px;
+    background-color: #a1a1a1;
+    border-radius:7.5px ;
+    float: left;
+    margin-left: 10px;
+}
+.choose-ol li div:hover{
+    background-color: #0040ff;
+}
+.choose-image ol .choose-circle{
+    background-color: #0040ff;
+}
+                                                                /* travel */
+.travel{
+    width:100%;
+    height:70vh;
+    padding-top: 5%;
+}
+.travel-image{
+    width:100%;
+    height:90%;
+    background: url(../images/ПУТЕШЕСТВИЯ\ _\ ТУРЫ\ _\ ОТДЫХ.jpg) no-repeat center fixed;
+    background-size: cover;
+    position: relative;
+}
+.travel-overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.travel-content{
+    width:80%;
+    height: 110px;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    overflow: auto;
+}
+.travel-icon{
+    float: left;
+    width:25%;
+    height:100%;
+    text-align: center;
+}
+.travel-icon1{
+    font-size: 40px;
+    color:#1E90FF;
+}
+.travel-icon2{
+    font-size: 40px;
+    color:#32CD32;
+}
+.travel-icon3{
+    font-size: 40px;
+    color: #FF8C00;
+}
+.travel-icon4{
+    font-size: 40px;
+    color: #FFD700;  
+}
+.travel-icon p{
+    font-size: 20px;
+    margin-top: 10px;
+    text-transform: capitalize;
+}
+                                                                        /* price */
+.price{
+    margin-top: 50px;
+}
+.price-line{
+    width:150px;
+}
+.price-container{
+    width:80%;
+    height:60%;
+    margin: auto;
+    overflow: auto;
+    color:#000;
+}
+.price-div1{
+    width:30%;
+    height:100%;
+    float: left;
+    border:3px solid #567ef4;
+    border-radius: 10px;
+    text-align: center;
+    padding:30px;
+    position: relative;
+}
+.price-div1::after{
+    content: "";
+    width:100%;
+    height:0;
+    position: absolute;
+    top:0;
+    left: 0;
+    background-color: #0040ff;
+    z-index: -1;
+}
+.price-div1:hover::after{
+    width:100%;
+    height:100%;
+    transition: 1s;
+    opacity: 0.2;
+}
+.price-div2{
+    margin: 0 5%;
+}
+.price-div1 h3{
+    font-size: 25px;
+    text-transform: capitalize;
+}
+.price-div1:hover h3{
+    color: #0040ff;
+}
+.price-circle{
+    width:100px;
+    height:100px;
+    border:3px solid #567ef4;
+    border-radius: 50px;
+    margin: 20px auto 20px auto;
+}
+.price-circle h2{
+    font-size: 35px;
+    margin-top: 27px;
+}
+.price-div1 ul li{
+    list-style: none;
+    margin-top: 12px;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+.price-div1 button{
+    width:200px;
+    margin-top: 30px;
+    border: 2px solid #1E90FF;
+    font-size: 18px;
+    border-radius: 5px;
+    text-transform: capitalize;
+    background-color: #fff;
+}
+                                                                      /* best */
+.best{
+    width:100%;
+    height:50vh;
+}
+.best-image{
+    width:100%;
+    height:100%;
+    background: url(../images/Sea\ Photo\ And\ Picture\ For\ Free\ Download\ -\ Pngtree.jpg) fixed no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.best-overlay{
+    width: 100%;
+    height:100%;
+    position: absolute;
+    background-color: rgba(138, 138, 138, 0.4);
+}
+.best-content{
+    width:75%;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    overflow: auto;
+}
+.best-left{
+    width: 50%;
+    overflow: auto;
+    float: left;
+}
+.best-team-image{
+    width:100;
+    height:100;
+    border-radius: 50px;
+    background: url(../images/download\ im.jpg) center;
+    background-size: cover;
+    float: left;
+}
+.best-top{
+    height:90;
+    margin-top: -15;
+    margin-left: 120;
+}
+.best-content h2{
+    font-size: 35;
+    margin: 25 0 10 0;
+    text-transform: capitalize;
+}
+.best-content h3{
+    font-size: 20;
+    color: #0056c7;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+}
+.best-content p{
+    margin-top: 22;
+    font-size: 18px;
+    line-height: 30px;
+    color: #000000;
+    text-transform: capitalize;
+    letter-spacing: 0.5;
+    word-spacing: 1;
+}
+.best-right{
+    float: left;
+}
+.best-team-image2{
+    background-image: url(../images/Hiking\ Yosemite\ __\ California\ National\ Parks\ __\ Winter\ Photography\ __\ Portrait\ Photography.jpg);
+}
+                                                            /* team */
+.team{
+    width:100%;
+    height:100vh;
+    color:#000;
+    text-align: center;
+}
+.team-h2{
+    padding-top: 130px;
+}
+.team-line{
+    width:70px;
+}
+.team-container, .news-container{
+    width:80%;
+    margin: auto;
+    overflow: auto;
+}
+.team-div1{
+    width:30%;
+    height:50%;background-color: #cacaca;
+    float: left;
+    border-radius: 10px;
+    position: relative;
+}
+.team-div2{
+    margin: 0 5%;
+}
+.team-div1::after,.news-div1::after{
+    content:" ";
+    position: absolute;
+    width:100%;
+    height: 0;
+    top:0;
+    left:0;
+    background-color: #1E90FF;
+    border-radius: 10px;
+}
+.team-div1:hover::after,.news-div1:hover::after{
+    opacity: 0.3;
+    width:100%;
+    height:100%;
+    transition: 1s;
+}
+.team-image{
+    width:80%;
+    height:60%;
+    margin: 30 auto 20 auto;
+    position: relative;
+    z-index: 1;
+}
+.team-person{
+    width:100%;
+    height:100%;
+    background: url(../images/Eddie\ Bauer\ Men\'s\ Hat.jpg) center;
+    background-size: cover;
+}
+.team-icon{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    height:100%;
+    display: none;
+}
+.team-icon a{
+    display: block;
+    color:#ffffff;
+    background-color: rgb(0, 55, 255);
+    width:40px;
+    height: 40px;
+    margin-left: 250px;
+}
+.team-icon a i{
+    font-size: 30;
+    line-height: 40px;
+}
+.team-div1:hover .team-icon{
+    display: block;
+}
+.team-content{
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+    text-align: center;
+}
+.team-content p{
+    color: #515151;
+    line-height: 20px;
+    font-size: 17px;
+    width:80%;
+    margin: 10 auto 20 auto;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+}
+.team-div1:hover .team-content h2{
+    color:#fff;
+}
+.team-div1:hover .team-content p{
+    color:#2064d9;
+}
+.team-person2{
+    background: url(../images/How\ to\ look\ confident.jpg) ;
+    background-size: cover;
+}
+.team-person3{
+    background: url(../images/download\ q.jpg) center;
+    background-size: cover;
+}
+                                                                            /* news */
+.news{
+    width:100%;
+    height:100vh;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+}
+.news-h2{
+    padding-top:55px;
+    text-align: center;
+}
+.news-div1{
+    width:30%;
+    float: left;
+    height:70%;
+    border: 2px solid #1E90FF;
+    border-radius: 10px;
+    position: relative;
+    padding: 20px;
+}
+.news-div2{
+    margin: 0 5%;
+}
+.news-div1::after{
+    z-index:-1;
+}
+.news-image{
+    width:80%;
+    height:50%;
+    background: url(../images/download\ ne.jpg) center;
+    background-size: cover;
+    margin: auto;
+    border-radius: 10px;
+}
+.news-content{
+    margin-top: 6%;
+    width:100%;
+    height:44%;
+    text-align: center;
+    color: #000;
+}
+.news-icon1{
+    font-size:20px;
+    color:#1E90FF;
+}
+.news-icon2{
+    font-size:20px;
+    color: #FFD700;
+}
+.news-icon3{
+    font-size:20px;
+    color: #32CD32;
+}
+.news-icon span{
+    margin-right: 10px;
+}
+.news-div1:hover .news-icon span,.news-div1:hover .news-content p{
+    color:#035ab2;
+    transition: 1s;
+}
+.news-content h2{
+    margin: 20px 0;
+    font-size: 23px;
+    text-transform: capitalize;
+}
+.news-div1:hover .news-content h2{
+    color:#ffffff;
+    transition: 1s;
+}
+.news-content p{
+    font-size: 17px;
+    line-height: 20px;
+}
+.news-p{
+    margin-top: 40px;
+    color:#1E90FF;
+    cursor: pointer;
+}
+.news-image2{
+    background-image: url(../images/download\ news.jpg);
+}
+.news-icon4{
+    color:#FF8C00;
+}
+.news-icon5{
+    color:#555555
+}
+.news-icon6{
+    color:#104E8B
+}
+.news-image3{
+    background-image: url(../images/l.jpg) ;
+}
+.news-icon7{
+    color:#228B22;
+}
+.news-icon8{
+    color:#8B4513;
+}
+.news-icon9{
+    color:#FF4500;
+}
+                                                            /* footer */
+.footer{
+    margin-top: 50px;
+    width:100%;
+    height:350px;
+    background-color: #6c6c6c;
+    text-align: center;
+    padding: 20px;
+}
+.footer-image{
+    width:300px;
+    height:200px;
+    margin:auto;
+    background: url(../images/th.jpg) center;
+    background-size: cover;
+    border-radius:10px;
+}
+.footer-icon{
+    margin-top: 20px;
+}
+.footer-icon a i{
+    width:50px;
+    height:50px;
+    border-radius: 25px;
+    background-color: #363636;
+    line-height: 50px;
+    margin-left: 5px;
+}
+.footer-icon a{
+    font-size: 25;
+    color: #fff;
+    text-align: center;
+}
+.footer-icon a i:hover{
+    background-color: #000;
+}
+.footer p{
+    padding-top: 20px;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+}
